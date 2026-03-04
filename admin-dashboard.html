@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>School Admin Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<div class="flex min-h-screen">
+
+  <!-- ========== SIDEBAR ========== -->
+  <aside class="w-64 bg-white shadow-xl hidden md:flex flex-col">
+    <div class="p-6 border-b">
+      <h2 class="text-2xl font-extrabold text-indigo-700">School Admin</h2>
+      <p class="text-sm text-gray-500 mt-1">Website Control Panel</p>
+    </div>
+
+    <nav class="flex-1 p-4 space-y-1 text-gray-700 text-sm">
+      <a class="flex items-center gap-3 px-4 py-2 rounded bg-indigo-50 text-indigo-700 font-semibold">
+        Dashboard Overview
+      </a>
+      <a class="flex items-center gap-3 px-4 py-2 rounded hover:bg-gray-100">
+        Homepage Banners
+      </a>
+      <a class="flex items-center gap-3 px-4 py-2 rounded hover:bg-gray-100">
+        Notices & Announcements
+      </a>
+      <a class="flex items-center gap-3 px-4 py-2 rounded hover:bg-gray-100">
+        Posters & Events
+      </a>
+      <a class="flex items-center gap-3 px-4 py-2 rounded hover:bg-gray-100">
+        School Gallery
+      </a>
+      <a class="flex items-center gap-3 px-4 py-2 rounded hover:bg-gray-100">
+        Teachers Profile
+      </a>
+      <a class="flex items-center gap-3 px-4 py-2 rounded hover:bg-gray-100">
+        About School
+      </a>
+      <a class="flex items-center gap-3 px-4 py-2 rounded hover:bg-gray-100" href="#admissionsSection">
+  Admissions
+</a>
+    </nav>
+
+    <div class="p-4 border-t">
+      <a href="login.html" class="block text-center text-red-600 font-semibold">
+        Logout
+      </a>
+    </div>
+  </aside>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main class="flex-1 p-6 space-y-10">
+
+    <!-- HEADER -->
+    <div class="flex justify-between items-center">
+      <div>
+        <h1 class="text-3xl font-bold text-gray-800">Admin Dashboard</h1>
+        <p class="text-gray-500 text-sm mt-1">
+          Manage all website content from one place
+        </p>
+      </div>
+      <p class="text-sm text-gray-600">
+        Logged in as <b>Administrator</b>
+      </p>
+    </div>
+
+    <!-- STATS -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+      <div class="bg-white p-5 rounded-xl shadow">
+        <p class="text-sm text-gray-500">Banners</p>
+        <p class="text-3xl font-bold text-indigo-700">4</p>
+      </div>
+      <div class="bg-white p-5 rounded-xl shadow">
+        <p class="text-sm text-gray-500">Notices</p>
+        <p class="text-3xl font-bold text-indigo-700">9</p>
+      </div>
+      <div class="bg-white p-5 rounded-xl shadow">
+        <p class="text-sm text-gray-500">Gallery Photos</p>
+        <p class="text-3xl font-bold text-indigo-700">28</p>
+      </div>
+      <div class="bg-white p-5 rounded-xl shadow">
+        <p class="text-sm text-gray-500">Teachers</p>
+        <p class="text-3xl font-bold text-indigo-700">16</p>
+      </div>
+    </div>
+
+    <!-- BANNERS -->
+   <section class="bg-white p-6 rounded-xl shadow">
+  <h2 class="text-xl font-bold mb-4">Update Homepage Banner</h2>
+
+  <input
+    type="file"
+    id="bannerInput"
+    accept="image/*"
+    class="border p-2 rounded w-full mb-3"
+  />
+
+  <p class="text-sm text-gray-500">
+    Image upload karte hi website banner update ho jayega
+  </p>
+</section>
+
+    <!-- NOTICES -->
+    <section class="bg-white rounded-2xl shadow-xl p-6">
+  <h2 class="text-2xl font-bold mb-4 text-indigo-700 flex items-center gap-2">
+    📝 Manage Notices
+  </h2>
+
+  <!-- Add Notice -->
+  <div class="flex gap-3 mb-4">
+    <input
+      type="text"
+      id="noticeInput"
+      placeholder="Enter new notice..."
+      class="flex-1 border rounded-lg px-4 py-2 focus:outline-indigo-600"
+    />
+    <button
+      onclick="addNotice()"
+      class="bg-indigo-700 text-white px-5 py-2 rounded-lg hover:bg-indigo-800">
+      Add
+    </button>
+  </div>
+
+  <!-- Notice List -->
+  <ul id="noticeList" class="space-y-3"></ul>
+</section>
+
+    <!-- GALLERY -->
+    <!-- GALLERY MANAGEMENT -->
+<section class="bg-white p-6 rounded-xl shadow">
+  <h2 class="text-xl font-bold text-gray-800 mb-4">Manage Gallery</h2>
+
+  <input
+    id="galleryInput"
+    type="file"
+    multiple
+    accept="image/*"
+    class="w-full border p-2 rounded mb-3"
+  >
+
+  <button
+    onclick="addGalleryImages()"
+    class="bg-indigo-700 text-white px-6 py-2 rounded mb-6">
+    Upload Images
+  </button>
+
+  <div
+    id="galleryList"
+    class="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
+  </div>
+</section>
+
+<section id="admissionsSection" class="bg-white p-6 rounded-xl shadow">
+  <h2 class="text-2xl font-bold text-indigo-700 mb-4">Admission Submissions</h2>
+
+  <div class="overflow-x-auto">
+    <table class="min-w-full bg-white rounded-lg shadow">
+      <thead class="bg-indigo-600 text-white">
+        <tr>
+          <th class="px-4 py-2">Student Name</th>
+          <th>DOB</th>
+          <th>Gender</th>
+          <th>Course/Class</th>
+          <th>Father Name</th>
+          <th>Mobile</th>
+          <th>Email</th>
+          <th>City</th>
+          <th>Address</th>
+          <th>Submitted On</th>
+        </tr>
+      </thead>
+      <tbody id="admissionTableBody" class="divide-y divide-gray-200">
+        <!-- JS will populate rows -->
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<script>
+const tableBody = document.getElementById("admissionTableBody");
+
+// Load submissions from localStorage
+const submissions = JSON.parse(localStorage.getItem("ADMISSIONS") || "[]");
+
+submissions.forEach(sub => {
+  const tr = document.createElement("tr");
+  tr.classList.add("border-b");
+
+  tr.innerHTML = `
+    <td class="px-4 py-2">${sub.studentName}</td>
+    <td class="px-4 py-2">${sub.dob}</td>
+    <td class="px-4 py-2">${sub.gender}</td>
+    <td class="px-4 py-2">${sub.course}</td>
+    <td class="px-4 py-2">${sub.fatherName}</td>
+    <td class="px-4 py-2">${sub.mobile}</td>
+    <td class="px-4 py-2">${sub.email}</td>
+    <td class="px-4 py-2">${sub.city}</td>
+    <td class="px-4 py-2">${sub.address}</td>
+    <td class="px-4 py-2">${sub.submittedOn}</td>
+  `;
+  tableBody.appendChild(tr);
+});
+</script>
+
+    <!-- TEACHERS -->
+<!-- TEACHERS MANAGEMENT -->
+<section class="bg-white p-6 rounded-xl shadow">
+  <h2 class="text-xl font-bold text-gray-800 mb-4">Manage Teachers</h2>
+
+  <!-- FORM -->
+  <div class="grid md:grid-cols-2 gap-4 mb-6">
+    <input id="tName" type="text" placeholder="Teacher Name"
+      class="border p-2 rounded w-full">
+
+    <input id="tSubject" type="text" placeholder="Subject / Designation"
+      class="border p-2 rounded w-full">
+
+    <textarea id="tAbout" rows="3" placeholder="About Teacher"
+      class="border p-2 rounded w-full md:col-span-2"></textarea>
+
+    <input id="tPhoto" type="file" accept="image/*"
+      class="border p-2 rounded w-full md:col-span-2">
+
+    <button onclick="addTeacher()"
+      class="bg-indigo-700 text-white px-6 py-2 rounded md:col-span-2">
+      ➕ Add Teacher
+    </button>
+  </div>
+ 
+<!-- PRINCIPAL MESSAGE -->
+    <section class="bg-white p-8 rounded-2xl shadow-lg max-w-3xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6 text-indigo-700">Update Principal Message</h2>
+
+      <form id="principalForm" class="space-y-6">
+
+        <!-- Photo Upload -->
+        <div>
+          <label class="block font-semibold mb-2">Principal Photo</label>
+          <input type="file" id="principalPhotoInput" accept="image/*" class="block w-full border p-2 rounded">
+          <img id="previewPhoto" src="" class="h-48 w-48 object-cover rounded-full mt-4 hidden shadow-lg" />
+        </div>
+
+        <!-- Name -->
+        <div>
+          <label class="block font-semibold mb-2">Principal Name</label>
+          <input type="text" id="principalNameInput" 
+                 class="w-full border rounded p-2" 
+                 placeholder="Enter principal's name"/>
+        </div>
+
+        <!-- Message -->
+        <div>
+          <label class="block font-semibold mb-2">Message</label>
+          <textarea id="principalMessageInput"
+                    class="w-full border rounded p-3 h-32"
+                    placeholder="Enter principal's message"></textarea>
+        </div>
+
+        <button type="submit" class="bg-indigo-700 text-white px-6 py-3 rounded-full font-semibold hover:bg-indigo-800 transition">
+          Save Changes
+        </button>
+
+      </form>
+    </section>
+
+  </main>
+</div>
+
+<script>
+// Load existing data on page load
+window.addEventListener('DOMContentLoaded', () => {
+  const data = JSON.parse(localStorage.getItem("PRINCIPAL_DATA")) || {};
+
+  if(data.photo) {
+    document.getElementById('previewPhoto').src = data.photo;
+    document.getElementById('previewPhoto').classList.remove('hidden');
+  }
+
+  document.getElementById('principalMessageInput').value = data.message || '';
+  document.getElementById('principalNameInput').value = data.name || '';
+});
+
+// Preview selected photo
+document.getElementById('principalPhotoInput').addEventListener('change', function(e) {
+  const file = e.target.files[0];
+  if(file) {
+    const reader = new FileReader();
+    reader.onload = function(e) {
+      document.getElementById('previewPhoto').src = e.target.result;
+      document.getElementById('previewPhoto').classList.remove('hidden');
+    }
+    reader.readAsDataURL(file);
+  }
+});
+
+// Save data to localStorage
+document.getElementById('principalForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const message = document.getElementById('principalMessageInput').value;
+  const name = document.getElementById('principalNameInput').value;
+  const photo = document.getElementById('previewPhoto').src || '';
+
+  const data = { message, name, photo };
+  localStorage.setItem("PRINCIPAL_DATA", JSON.stringify(data));
+
+  alert("Principal message saved successfully!");
+});
+</script>
+
+<script>
+  const bannerInput = document.getElementById("bannerInput");
+
+  bannerInput.addEventListener("change", function () {
+    const file = this.files[0];
+    if (!file) return;
+
+    const reader = new FileReader();
+
+    reader.onload = function (e) {
+      localStorage.setItem("HERO_BANNER", e.target.result);
+      alert("Banner updated! Ab website refresh karo.");
+    };
+
+    reader.readAsDataURL(file);
+  });
+</script>
+
+<script>
+  document.getElementById("bannerInput").addEventListener("change", function () {
+    const file = this.files[0];
+    if (!file) return;
+
+    const reader = new FileReader();
+    reader.onload = function (e) {
+      localStorage.setItem("HERO_BANNER", e.target.result);
+      alert("Banner updated successfully!");
+    };
+    reader.readAsDataURL(file);
+  });
+</script>
+
+<script>
+  let notices = JSON.parse(localStorage.getItem("SCHOOL_NOTICES")) || [];
+
+  const noticeList = document.getElementById("noticeList");
+
+  function renderNotices() {
+    noticeList.innerHTML = "";
+
+    notices.forEach((n, index) => {
+      noticeList.innerHTML += `
+        <li class="flex justify-between items-center bg-gray-50 p-3 rounded-lg shadow-sm">
+          <span class="text-gray-700">📢 ${n.text}</span>
+          <button
+            onclick="deleteNotice(${index})"
+            class="text-red-600 hover:text-red-800 font-semibold">
+            Delete
+          </button>
+        </li>
+      `;
+    });
+
+    localStorage.setItem("SCHOOL_NOTICES", JSON.stringify(notices));
+  }
+
+  function addNotice() {
+    const input = document.getElementById("noticeInput");
+
+    if (input.value.trim() === "") return alert("Notice cannot be empty");
+
+    notices.unshift({ text: input.value });
+    input.value = "";
+    renderNotices();
+  }
+
+  function deleteNotice(index) {
+    if (!confirm("Delete this notice?")) return;
+    notices.splice(index, 1);
+    renderNotices();
+  }
+
+  renderNotices();
+
+  localStorage.setItem(
+  "SCHOOL_TEACHERS",
+  JSON.stringify(teachers)
+);
+</script>
+
+<script>
+let teachers = JSON.parse(localStorage.getItem("SCHOOL_TEACHERS")) || [];
+const list = document.getElementById("teacherList");
+
+function renderTeachers() {
+  list.innerHTML = "";
+
+  if (teachers.length === 0) {
+    list.innerHTML =
+      "<p class='col-span-full text-center text-gray-500'>No teachers added</p>";
+    return;
+  }
+
+  teachers.forEach((t, i) => {
+    list.innerHTML += `
+      <div class="border rounded-xl p-4 bg-gray-50">
+        <img src="${t.photo}"
+          class="w-full h-40 object-cover rounded mb-2">
+
+        <h4 class="font-bold">${t.name}</h4>
+        <p class="text-sm text-indigo-600">${t.subject}</p>
+        <p class="text-xs text-gray-600 line-clamp-2">${t.about}</p>
+
+        <button onclick="deleteTeacher(${i})"
+          class="mt-2 text-red-600 text-sm font-semibold">
+          Delete
+        </button>
+      </div>
+    `;
+  });
+
+  localStorage.setItem("SCHOOL_TEACHERS", JSON.stringify(teachers));
+}
+
+function addTeacher() {
+  const name = tName.value.trim();
+  const subject = tSubject.value.trim();
+  const about = tAbout.value.trim();
+  const photoFile = tPhoto.files[0];
+
+  if (!name || !subject || !about || !photoFile) {
+    return alert("All fields required");
+  }
+
+  const reader = new FileReader();
+  reader.onload = function (e) {
+    teachers.unshift({
+      name,
+      subject,
+      about,
+      photo: e.target.result
+    });
+
+    tName.value = "";
+    tSubject.value = "";
+    tAbout.value = "";
+    tPhoto.value = "";
+
+    renderTeachers();
+  };
+  reader.readAsDataURL(photoFile);
+}
+
+function deleteTeacher(index) {
+  if (!confirm("Delete this teacher?")) return;
+  teachers.splice(index, 1);
+  renderTeachers();
+}
+
+renderTeachers();
+</script>
+
+<script>
+let gallery = JSON.parse(localStorage.getItem("SCHOOL_GALLERY")) || [];
+const galleryList = document.getElementById("galleryList");
+
+function renderGallery() {
+  galleryList.innerHTML = "";
+
+  if (gallery.length === 0) {
+    galleryList.innerHTML =
+      "<p class='col-span-full text-center text-gray-500'>No gallery images uploaded</p>";
+    return;
+  }
+
+  gallery.forEach((img, index) => {
+    galleryList.innerHTML += `
+      <div class="relative border rounded-xl overflow-hidden bg-gray-50">
+        <img src="${img}" class="w-full h-40 object-cover">
+
+        <button
+          onclick="deleteGalleryImage(${index})"
+          class="absolute top-2 right-2 bg-red-600 text-white text-xs px-2 py-1 rounded">
+          Delete
+        </button>
+      </div>
+    `;
+  });
+
+  localStorage.setItem("SCHOOL_GALLERY", JSON.stringify(gallery));
+}
+
+function addGalleryImages() {
+  const files = galleryInput.files;
+  if (!files.length) return alert("Please select images");
+
+  Array.from(files).forEach(file => {
+    const reader = new FileReader();
+    reader.onload = e => {
+      gallery.unshift(e.target.result);
+      renderGallery();
+    };
+    reader.readAsDataURL(file);
+  });
+
+  galleryInput.value = "";
+}
+
+function deleteGalleryImage(index) {
+  if (!confirm("Delete this image?")) return;
+  gallery.splice(index, 1);
+  renderGallery();
+}
+
+renderGallery();
+</script>
+
+<script>
+function savePrincipal() {
+  const data = {
+    name: document.getElementById("pName").value,
+    role: document.getElementById("pRole").value,
+    subRole: document.getElementById("pSubRole").value,
+    photo: document.getElementById("pPhoto").value,
+    message: document.getElementById("pMessage").value
+  };
+
+  localStorage.setItem("PRINCIPAL_DATA", JSON.stringify(data));
+  alert("Principal message updated successfully!");
+}
+</script>
+
+<script>
+function savePrincipal() {
+  const msg = document.getElementById("principalMessage").value.trim();
+  const photoFile = document.getElementById("principalPhoto").files[0];
+
+  if (!msg || !photoFile) {
+    return alert("Message aur photo dono required hai");
+  }
+
+  const reader = new FileReader();
+  reader.onload = function (e) {
+    const data = {
+      message: msg,
+      photo: e.target.result
+    };
+
+    localStorage.setItem("PRINCIPAL_DATA", JSON.stringify(data));
+    alert("Principal message updated successfully!");
+  };
+
+  reader.readAsDataURL(photoFile);
+}
+</script>
+
+<script>
+const PASSWORD = "admin123"; // Change your password
+
+const msgInput = document.getElementById("principalMessage");
+const photoInput = document.getElementById("principalPhoto");
+const previewImg = document.getElementById("principalPreview");
+
+// Show preview when file selected
+photoInput.addEventListener("change", function() {
+  const file = this.files[0];
+  if (file) {
+    const reader = new FileReader();
+    reader.onload = e => {
+      previewImg.src = e.target.result;
+      previewImg.classList.remove("hidden");
+    }
+    reader.readAsDataURL(file);
+  }
+});
+
+// Load existing data
+const data = JSON.parse(localStorage.getItem("PRINCIPAL_DATA"));
+if (data) {
+  msgInput.value = data.message;
+  previewImg.src = data.photo;
+  previewImg.classList.remove("hidden");
+}
+
+// Save / Update
+function savePrincipal() {
+  const pass = document.getElementById("adminPass").value;
+  if (pass !== PASSWORD) return alert("Wrong admin password!");
+
+  const msg = msgInput.value.trim();
+  const file = photoInput.files[0];
+
+  if (!msg && !file && !data) return alert("Message or photo required!");
+
+  if (file) {
+    const reader = new FileReader();
+    reader.onload = e => {
+      const obj = { message: msg || (data ? data.message : ""), photo: e.target.result };
+      localStorage.setItem("PRINCIPAL_DATA", JSON.stringify(obj));
+      alert("Principal message saved!");
+      location.reload();
+    }
+    reader.readAsDataURL(file);
+  } else {
+    const obj = { message: msg, photo: data ? data.photo : "" };
+    localStorage.setItem("PRINCIPAL_DATA", JSON.stringify(obj));
+    alert("Principal message saved!");
+    location.reload();
+  }
+}
+
+// Delete
+function deletePrincipal() {
+  const pass = document.getElementById("adminPass").value;
+  if (pass !== PASSWORD) return alert("Wrong admin password!");
+  localStorage.removeItem("PRINCIPAL_DATA");
+  alert("Principal message deleted!");
+  location.reload();
+}
+</script>
+
+<script>
+// Load existing principal data
+window.addEventListener('DOMContentLoaded', () => {
+  const data = JSON.parse(localStorage.getItem("PRINCIPAL_DATA")) || {};
+
+  if(data.photo) {
+    document.getElementById('previewPhoto').src = data.photo;
+    document.getElementById('previewPhoto').classList.remove('hidden');
+  }
+
+  document.getElementById('principalMessageInput').value = data.message || '';
+  document.getElementById('principalNameInput').value = data.name || '';
+});
+
+// Show photo preview
+document.getElementById('principalPhotoInput').addEventListener('change', function(e) {
+  const file = e.target.files[0];
+  if(file) {
+    const reader = new FileReader();
+    reader.onload = e => {
+      document.getElementById('previewPhoto').src = e.target.result;
+      document.getElementById('previewPhoto').classList.remove('hidden');
+    }
+    reader.readAsDataURL(file);
+  }
+});
+
+// Save principal data
+document.getElementById('principalForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById('principalNameInput').value.trim();
+  const message = document.getElementById('principalMessageInput').value.trim();
+  const photo = document.getElementById('previewPhoto').src || '';
+
+  if(!name || !message || !photo) return alert("All fields are required!");
+
+  localStorage.setItem("PRINCIPAL_DATA", JSON.stringify({ name, message, photo }));
+  alert("Principal message saved successfully!");
+  location.reload();
+});
+</script>
+
+
+</body>
+</html>

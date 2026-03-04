@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Our Teachers | Virat Children Academy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'Poppins', sans-serif; }
+</style>
+</head>
+
+<body class="bg-gray-50">
+
+  <!-- ================= NAVBAR ================= -->
+<header class="sticky top-0 z-50 bg-white shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-16">
+
+    <!-- Logo -->
+    <div class="flex items-center gap-3">
+      <img src="logo.jpg" alt="Virat Children Academy Logo"
+           class="h-11 w-11 object-cover rounded-full border-2 border-indigo-700">
+      <span class="font-extrabold text-indigo-700 text-lg hidden sm:block">
+        Virat Children Academy
+      </span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex items-center gap-6 font-medium text-gray-700">
+
+      <a href="index.html" class="hover:text-indigo-700 transition">Home</a>
+      <a href="about.html" class="hover:text-indigo-700 transition">About</a>
+      <a href="teacher.html" class="hover:text-indigo-700 transition">Teachers</a>
+      <a href="admission.html" class="hover:text-indigo-700 transition">Admission</a>
+      <a href="gallery.html" class="hover:text-indigo-700 transition">Gallery</a>
+      <a href="#contact" class="hover:text-indigo-700 transition">Contact</a>
+
+      <!-- Login Button -->
+      <a href="login.html"
+         class="ml-4 flex items-center gap-2 px-5 py-2
+                bg-indigo-700 text-white rounded-full
+                font-semibold text-sm
+                hover:bg-indigo-800 transition shadow">
+
+        <!-- User Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg"
+             class="w-4 h-4"
+             fill="none"
+             viewBox="0 0 24 24"
+             stroke="currentColor"
+             stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                d="M5.121 17.804A9 9 0 1118.879 17.804M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+        </svg>
+
+        Login
+      </a>
+    </nav>
+
+    <!-- Hamburger -->
+    <button id="menuBtn" class="md:hidden text-3xl text-indigo-700">&#9776;</button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu"
+       class="hidden md:hidden bg-white shadow-xl absolute top-16 left-0 w-full">
+
+    <a href="index.html" class="block px-6 py-3 border-b">Home</a>
+    <a href="about.html" class="block px-6 py-3 border-b">About</a>
+    <a href="teacher.html" class="block px-6 py-3 border-b">Teachers</a>
+    <a href="admission.html" class="block px-6 py-3 border-b">Admission</a>
+    <a href="gallery.html" class="block px-6 py-3 border-b">Gallery</a>
+    <a href="#contact" class="block px-6 py-3 border-b">Contact</a>
+
+    <!-- Mobile Login -->
+    <a href="login.html"
+       class="block px-6 py-4 text-indigo-700 font-semibold
+              flex items-center gap-2">
+
+      <svg xmlns="http://www.w3.org/2000/svg"
+           class="w-5 h-5"
+           fill="none"
+           viewBox="0 0 24 24"
+           stroke="currentColor"
+           stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round"
+              d="M5.121 17.804A9 9 0 1118.879 17.804M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+      </svg>
+
+      Login
+    </a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-20">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-4xl md:text-5xl font-extrabold mb-4">
+      Our Dedicated Teachers
+    </h2>
+    <p class="text-lg text-indigo-100 max-w-3xl mx-auto">
+      Experienced, caring, and passionate educators.
+    </p>
+  </div>
+</section>
+
+<!-- ================= FILTER ================= -->
+<section class="py-8 bg-white">
+  <div class="max-w-6xl mx-auto px-6 flex justify-center">
+    <select id="subjectFilter"
+      class="border rounded-lg px-4 py-2 text-gray-700">
+      <option value="all">All Subjects</option>
+    </select>
+  </div>
+</section>
+
+<!-- ================= TEACHERS GRID ================= -->
+<section class="py-16 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div id="teachersContainer"
+      class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+    </div>
+  </div>
+</section>
+
+<!-- ================= VIEW PROFILE MODAL ================= -->
+<div id="profileModal"
+  class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50">
+  <div class="bg-white rounded-2xl max-w-md w-full p-6 relative">
+    <button onclick="closeModal()"
+      class="absolute top-3 right-3 text-gray-500 text-xl">✕</button>
+
+    <img id="modalImg" class="w-full h-60 object-cover rounded-xl mb-4">
+    <h3 id="modalName" class="text-xl font-bold"></h3>
+    <p id="modalSubject" class="text-indigo-600 font-medium mb-2"></p>
+    <p id="modalAbout" class="text-gray-600 text-sm"></p>
+  </div>
+</div>
+
+<script>
+let teachers =
+  JSON.parse(localStorage.getItem("SCHOOL_TEACHERS")) || [];
+
+const container = document.getElementById("teachersContainer");
+const filter = document.getElementById("subjectFilter");
+
+function loadSubjects() {
+  const subjects = [...new Set(teachers.map(t => t.subject))];
+  subjects.forEach(sub => {
+    filter.innerHTML += `<option value="${sub}">${sub}</option>`;
+  });
+}
+
+function renderTeachers(list) {
+  container.innerHTML = "";
+
+  if (list.length === 0) {
+    container.innerHTML =
+      "<p class='col-span-full text-center text-gray-500'>No teachers found</p>";
+    return;
+  }
+
+  list.forEach((t, i) => {
+    container.innerHTML += `
+      <div class="bg-white shadow rounded-2xl overflow-hidden text-center">
+        <img src="${t.photo}"
+          class="w-full h-60 object-cover">
+
+        <div class="p-6">
+          <h4 class="font-bold text-lg">${t.name}</h4>
+          <p class="text-sm text-indigo-600 mb-1">${t.subject}</p>
+          <p class="text-gray-600 text-sm line-clamp-2">
+            ${t.about}
+          </p>
+
+          <button onclick="openProfile(${i})"
+            class="mt-4 text-indigo-600 font-semibold">
+            View Profile →
+          </button>
+        </div>
+      </div>
+    `;
+  });
+}
+
+filter.addEventListener("change", () => {
+  if (filter.value === "all") {
+    renderTeachers(teachers);
+  } else {
+    renderTeachers(
+      teachers.filter(t => t.subject === filter.value)
+    );
+  }
+});
+
+function openProfile(index) {
+  const t = teachers[index];
+  document.getElementById("modalImg").src = t.photo;
+  document.getElementById("modalName").innerText = t.name;
+  document.getElementById("modalSubject").innerText = t.subject;
+  document.getElementById("modalAbout").innerText = t.about;
+  document.getElementById("profileModal").classList.remove("hidden");
+  document.getElementById("profileModal").classList.add("flex");
+}
+
+function closeModal() {
+  document.getElementById("profileModal").classList.add("hidden");
+}
+
+loadSubjects();
+renderTeachers(teachers);
+</script>
+
+</body>
+</html>

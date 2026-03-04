@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Virat Children Academy | Kuchaman City</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    font-family: 'Sora', sans-serif;
+  }
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 0.3px;
+  }
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- ================= NAVBAR ================= -->
+<header class="sticky top-0 z-50 bg-white shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-16">
+
+    <!-- Logo -->
+    <div class="flex items-center gap-3">
+      <img src="logo.jpg" alt="Virat Children Academy Logo"
+           class="h-11 w-11 object-cover rounded-full border-2 border-indigo-700">
+      <span class="font-extrabold text-indigo-700 text-lg hidden sm:block">
+        Virat Children Academy
+      </span>
+    </div>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex items-center gap-6 font-medium text-gray-700">
+
+      <a href="index.html" class="hover:text-indigo-700 transition">Home</a>
+      <a href="about.html" class="hover:text-indigo-700 transition">About</a>
+      <a href="teacher.html" class="hover:text-indigo-700 transition">Teachers</a>
+      <a href="admission.html" class="hover:text-indigo-700 transition">Admission</a>
+      <a href="gallery.html" class="hover:text-indigo-700 transition">Gallery</a>
+      <a href="#contact" class="hover:text-indigo-700 transition">Contact</a>
+
+      <!-- Login Button -->
+      <a href="login.html"
+         class="ml-4 flex items-center gap-2 px-5 py-2
+                bg-indigo-700 text-white rounded-full
+                font-semibold text-sm
+                hover:bg-indigo-800 transition shadow">
+
+        <!-- User Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg"
+             class="w-4 h-4"
+             fill="none"
+             viewBox="0 0 24 24"
+             stroke="currentColor"
+             stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                d="M5.121 17.804A9 9 0 1118.879 17.804M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+        </svg>
+
+        Login
+      </a>
+    </nav>
+
+    <!-- Hamburger -->
+    <button id="menuBtn" class="md:hidden text-3xl text-indigo-700">&#9776;</button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu"
+       class="hidden md:hidden bg-white shadow-xl absolute top-16 left-0 w-full">
+
+    <a href="index.html" class="block px-6 py-3 border-b">Home</a>
+    <a href="about.html" class="block px-6 py-3 border-b">About</a>
+    <a href="teacher.html" class="block px-6 py-3 border-b">Teachers</a>
+    <a href="admission.html" class="block px-6 py-3 border-b">Admission</a>
+    <a href="gallery.html" class="block px-6 py-3 border-b">Gallery</a>
+    <a href="#contact" class="block px-6 py-3 border-b">Contact</a>
+
+    <!-- Mobile Login -->
+    <a href="login.html"
+       class="block px-6 py-4 text-indigo-700 font-semibold
+              flex items-center gap-2">
+
+      <svg xmlns="http://www.w3.org/2000/svg"
+           class="w-5 h-5"
+           fill="none"
+           viewBox="0 0 24 24"
+           stroke="currentColor"
+           stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round"
+              d="M5.121 17.804A9 9 0 1118.879 17.804M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+      </svg>
+
+      Login
+    </a>
+  </div>
+</header>
+
+
+<!-- ================= HERO ================= -->
+<section
+  id="hero"
+  class="relative overflow-hidden text-white py-28 h-[600px] md:h-[800px]
+         bg-cover bg-center"
+  style="background-image:url('depositphotos_3863571-stock-photo-school-wing-and-entrance.jpg')">
+
+  <!-- Dark Overlay -->
+  <div class="absolute inset-0 bg-black/40"></div>
+
+  <div class="relative max-w-6xl mx-auto px-6 text-center">
+    <span class="inline-block mb-4 px-4 py-1 text-sm rounded-full bg-white/20">
+      A Trusted Pre‑Primary School
+    </span>
+
+    <h2 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+      Education with <span class="text-yellow-300">Values</span> & Care
+    </h2>
+
+    <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8 text-white/90">
+      Nurturing young minds through joyful learning, discipline,
+      and a safe environment.
+    </p>
+
+    <div class="flex justify-center gap-4 flex-wrap">
+      <a href="admission.html#admission-open"
+         class="bg-white text-indigo-700 px-8 py-3 rounded-full font-semibold shadow hover:scale-105 transition">
+        Admissions Open
+      </a>
+      <a href="#about"
+         class="border border-white/50 px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-indigo-700 transition">
+        Learn More
+      </a>
+    </div>
+
+    <p class="mt-8 text-sm opacity-90">📍 Kuchaman City, Rajasthan</p>
+  </div>
+</section>
+
+<section class="py-20 bg-gray-50">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <!-- Card -->
+    <div class="relative bg-white rounded-2xl shadow-xl p-6 md:p-8">
+
+      <!-- LIVE Badge -->
+      <div class="absolute -top-4 left-6 bg-red-600 text-white px-4 py-1 rounded-full flex items-center gap-2 shadow-lg">
+        <span class="w-2.5 h-2.5 bg-white rounded-full animate-ping"></span>
+        <span class="font-semibold text-sm tracking-wide">LIVE</span>
+      </div>
+
+      <!-- Title -->
+      <h2 class="text-2xl md:text-3xl font-extrabold text-gray-800 mb-6">
+        Latest Updates
+      </h2>
+
+      <!-- Marquee -->
+      <marquee 
+        id="noticeMarquee"
+        direction="up" 
+        scrollamount="3" 
+        height="180"
+        onmouseover="this.stop();" 
+        onmouseout="this.start();"
+        class="space-y-4"
+      >
+
+        
+
+      </marquee>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+
+    <h2 class="text-4xl font-extrabold mb-6">
+      About <span class="text-indigo-700">Virat Children Academy</span>
+    </h2>
+
+    <p class="text-gray-600 max-w-4xl mx-auto text-lg leading-relaxed mb-14">
+      Virat Children Academy is a nurturing learning space where
+      children are encouraged to explore, learn, and grow with confidence.
+      We focus on early childhood education with strong moral values,
+      discipline, and joyful learning experiences.
+    </p>
+
+    <div class="p-8 rounded-2xl shadow hover:shadow-xl transition border">
+
+  <!-- Quality Education Icon -->
+  <div class="mb-4 flex justify-center">
+    <svg xmlns="http://www.w3.org/2000/svg"
+         class="w-12 h-12 text-indigo-700"
+         fill="none"
+         viewBox="0 0 24 24"
+         stroke="currentColor">
+      <!-- Graduation Cap -->
+      <path d="M12 3L2 8l10 5 10-5-10-5z"
+            stroke-width="1.8"
+            stroke-linejoin="round"/>
+      <!-- Tassel -->
+      <path d="M12 13v5"
+            stroke-width="1.8"
+            stroke-linecap="round"/>
+      <!-- Base -->
+      <path d="M5 10v4c0 1.5 3.1 3 7 3s7-1.5 7-3v-4"
+            stroke-width="1.8"
+            stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <h3 class="font-bold text-lg mb-2 text-gray-800">
+    Quality Education
+  </h3>
+
+  <p class="text-sm text-gray-600">
+    Strong academic foundation with modern teaching methods.
+  </p>
+</div>
+
+      <div class="p-8 rounded-2xl shadow hover:shadow-xl transition border">
+
+  <!-- Child Friendly Campus Icon -->
+  <div class="mb-4 flex justify-center">
+    <svg xmlns="http://www.w3.org/2000/svg"
+         class="w-12 h-12 text-indigo-700"
+         fill="none"
+         viewBox="0 0 24 24"
+         stroke="currentColor">
+
+      <!-- Child Head -->
+      <circle cx="12" cy="7" r="3" stroke-width="1.8"/>
+
+      <!-- Body -->
+      <path d="M6 21v-2a6 6 0 0112 0v2"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+
+      <!-- Protective Hands / Care -->
+      <path d="M4 13c2-2 4-3 8-3s6 1 8 3"
+            stroke-width="1.8"
+            stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <h3 class="font-bold text-lg mb-2 text-gray-800">
+    Child-Friendly Campus
+  </h3>
+
+  <p class="text-sm text-gray-600">
+    Safe, caring and joyful environment for every child.
+  </p>
+
+</div>
+
+      <div class="p-8 rounded-2xl shadow hover:shadow-xl transition border">
+
+  <!-- Holistic Growth Icon -->
+  <div class="mb-4 flex justify-center">
+    <svg xmlns="http://www.w3.org/2000/svg"
+         class="w-12 h-12 text-indigo-700"
+         fill="none"
+         viewBox="0 0 24 24"
+         stroke="currentColor">
+
+      <!-- Person -->
+      <circle cx="12" cy="6" r="3" stroke-width="1.8"/>
+      <path d="M6 21v-2a6 6 0 0112 0v2"
+            stroke-width="1.8"
+            stroke-linecap="round"/>
+
+      <!-- Growth Leaves -->
+      <path d="M4 12c2-2 4-3 8-3"
+            stroke-width="1.8"
+            stroke-linecap="round"/>
+      <path d="M20 12c-2-2-4-3-8-3"
+            stroke-width="1.8"
+            stroke-linecap="round"/>
+
+    </svg>
+  </div>
+
+  <h3 class="font-bold text-lg mb-2 text-gray-800">
+    Holistic Growth
+  </h3>
+
+  <p class="text-sm text-gray-600">
+    Focus on personality, values, creativity and confidence.
+  </p>
+
+</div>
+
+  </div>
+</section>
+
+
+<!-- ================= VISION & MISSION ================= -->
+<section class="py-24 bg-gradient-to-b from-white to-indigo-50">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-extrabold text-gray-800 mb-4">
+        Our Vision & Mission
+      </h2>
+      <p class="text-gray-500 max-w-2xl mx-auto">
+        Guiding principles that shape our approach to education
+        and child development.
+      </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- Vision -->
+      <div class="group bg-white rounded-2xl shadow-lg p-8
+                  hover:-translate-y-2 hover:shadow-2xl transition">
+
+        <div class="flex items-center gap-4 mb-4">
+          <div class="text-4xl group-hover:scale-110 transition">🌟</div>
+          <h3 class="text-2xl font-bold text-indigo-700">
+            Our Vision
+          </h3>
+        </div>
+
+        <p class="text-gray-600 leading-relaxed">
+          To develop confident, responsible, and lifelong learners
+          who are academically strong, morally grounded, and
+          capable of contributing positively to society.
+        </p>
+      </div>
+
+      <!-- Mission -->
+      <div class="group bg-white rounded-2xl shadow-lg p-8
+                  hover:-translate-y-2 hover:shadow-2xl transition">
+
+        <div class="flex items-center gap-4 mb-4">
+          <div class="text-4xl group-hover:scale-110 transition">🎯</div>
+          <h3 class="text-2xl font-bold text-indigo-700">
+            Our Mission
+          </h3>
+        </div>
+
+        <p class="text-gray-600 leading-relaxed">
+          To provide holistic education through modern teaching
+          methods, disciplined learning environments, individual
+          attention, and strong value-based education.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= ACADEMICS & CURRICULUM ================= -->
+<section id="academics" class="py-24 bg-gradient-to-b from-white to-indigo-50">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-extrabold text-gray-800 mb-4">
+        Academics & Curriculum
+      </h2>
+      <p class="text-gray-500 max-w-2xl mx-auto">
+        Our curriculum is designed to build strong foundations
+        through age-appropriate learning and joyful experiences.
+      </p>
+    </div>
+
+    <!-- Academic Levels -->
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-8">
+
+      <!-- Play Group -->
+      <div class="group bg-white rounded-2xl shadow-lg p-6 text-center
+                  hover:-translate-y-2 hover:shadow-2xl transition">
+        <div class="mb-4 flex justify-center group-hover:scale-110 transition">
+  <svg xmlns="http://www.w3.org/2000/svg"
+       class="w-14 h-14 text-indigo-700"
+       fill="none"
+       viewBox="0 0 24 24"
+       stroke="currentColor">
+
+    <!-- Child Head -->
+    <circle cx="12" cy="6" r="3" stroke-width="1.8"/>
+
+    <!-- Body -->
+    <path d="M7 21v-2a5 5 0 0110 0v2"
+          stroke-width="1.8"
+          stroke-linecap="round"/>
+
+    <!-- Protective Arms -->
+    <path d="M4 13c2-1 4-2 8-2"
+          stroke-width="1.8"
+          stroke-linecap="round"/>
+    <path d="M20 13c-2-1-4-2-8-2"
+          stroke-width="1.8"
+          stroke-linecap="round"/>
+
+  </svg>
+</div>
+        <h3 class="text-xl font-bold text-indigo-700 mb-2">
+          Play Group
+        </h3>
+        <p class="text-sm text-gray-600">
+          Focus on social skills, sensory development,
+          and learning through play and interaction.
+        </p>
+      </div>
+
+      <!-- Nursery -->
+      <div class="group bg-white rounded-2xl shadow-lg p-6 text-center
+                  hover:-translate-y-2 hover:shadow-2xl transition">
+        <div class="mb-4 flex justify-center group-hover:scale-110 transition">
+  <svg xmlns="http://www.w3.org/2000/svg"
+       class="w-14 h-14 text-indigo-700"
+       fill="none"
+       viewBox="0 0 24 24"
+       stroke="currentColor">
+
+    <!-- Head -->
+    <circle cx="12" cy="5" r="2.5" stroke-width="1.8"/>
+
+    <!-- Body -->
+    <path d="M12 8v4" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Arms -->
+    <path d="M8 11c2 1 4 1 8 0" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Growth Leaves -->
+    <path d="M5 15c3 0 4 2 4 4"
+          stroke-width="1.8"
+          stroke-linecap="round"/>
+    <path d="M19 15c-3 0-4 2-4 4"
+          stroke-width="1.8"
+          stroke-linecap="round"/>
+
+    <!-- Ground -->
+    <path d="M4 21h16" stroke-width="1.5" stroke-linecap="round"/>
+
+  </svg>
+</div>
+        <h3 class="text-xl font-bold text-indigo-700 mb-2">
+          Nursery
+        </h3>
+        <p class="text-sm text-gray-600">
+          Developing early language, numbers,
+          creativity, and motor skills.
+        </p>
+      </div>
+
+      <!-- LKG -->
+      <div class="group bg-white rounded-2xl shadow-lg p-6 text-center
+                  hover:-translate-y-2 hover:shadow-2xl transition">
+        <div class="mb-4 flex justify-center group-hover:scale-110 transition">
+  <svg xmlns="http://www.w3.org/2000/svg"
+       class="w-14 h-14 text-indigo-700"
+       fill="none"
+       viewBox="0 0 24 24"
+       stroke="currentColor">
+
+    <!-- Book outline -->
+    <path d="M4 5.5C4 4.1 5.1 3 6.5 3H20v16H6.5C5.1 19 4 17.9 4 16.5v-11z"
+          stroke-width="1.8"
+          stroke-linejoin="round"/>
+
+    <!-- Center fold -->
+    <path d="M12 3v16"
+          stroke-width="1.5"
+          stroke-linecap="round"/>
+
+    <!-- Page lines -->
+    <path d="M7.5 7h3M7.5 10h3M7.5 13h3"
+          stroke-width="1.4"
+          stroke-linecap="round"/>
+
+  </svg>
+</div>
+        <h3 class="text-xl font-bold text-indigo-700 mb-2">
+          LKG
+        </h3>
+        <p class="text-sm text-gray-600">
+          Building strong foundations in literacy,
+          numeracy, and structured learning.
+        </p>
+      </div>
+
+      <!-- UKG -->
+      <div class="group bg-white rounded-2xl shadow-lg p-6 text-center
+                  hover:-translate-y-2 hover:shadow-2xl transition">
+        <div class="mb-4 flex justify-center group-hover:scale-110 transition">
+  <svg xmlns="http://www.w3.org/2000/svg"
+       class="w-14 h-14 text-indigo-700"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor">
+
+    <!-- Graduation cap top -->
+    <path d="M2 9l10-5 10 5-10 5-10-5z"
+          stroke-width="1.8"
+          stroke-linejoin="round"/>
+
+    <!-- Cap base -->
+    <path d="M6 11v4c0 1.7 3.6 3 6 3s6-1.3 6-3v-4"
+          stroke-width="1.8"
+          stroke-linejoin="round"/>
+
+    <!-- Tassel -->
+    <path d="M22 9v5"
+          stroke-width="1.6"
+          stroke-linecap="round"/>
+
+    <circle cx="22" cy="15.5" r="0.8" fill="currentColor"/>
+
+  </svg>
+</div>
+        <h3 class="text-xl font-bold text-indigo-700 mb-2">
+          UKG
+        </h3>
+        <p class="text-sm text-gray-600">
+          Preparing children for primary education
+          with confidence and discipline.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <h2 class="text-4xl font-extrabold text-center mb-12">
+      Academic <span class="text-indigo-700">Excellence</span>
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white p-8 rounded-2xl shadow hover:-translate-y-1 transition">
+        <h3 class="font-bold text-lg mb-2 flex items-center gap-2">
+  <svg xmlns="http://www.w3.org/2000/svg"
+       class="w-5 h-5 text-indigo-700"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor">
+    <!-- Open book -->
+    <path d="M3 5h6a3 3 0 0 1 3 3v11a3 3 0 0 0-3-3H3z"
+          stroke-width="1.8"
+          stroke-linejoin="round"/>
+    <path d="M21 5h-6a3 3 0 0 0-3 3v11a3 3 0 0 1 3-3h6z"
+          stroke-width="1.8"
+          stroke-linejoin="round"/>
+  </svg>
+
+  Concept-Based Learning
+</h3>
+        <p class="text-sm text-gray-600">
+          We focus on understanding concepts rather than rote learning.
+        </p>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl shadow hover:-translate-y-1 transition">
+        <h3 class="font-bold text-lg mb-2 flex items-center gap-2">
+  <svg xmlns="http://www.w3.org/2000/svg"
+       class="w-5 h-5 text-indigo-700"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor">
+    <!-- Clipboard -->
+    <rect x="9" y="2" width="6" height="4" rx="1"
+          stroke-width="1.8"/>
+    <path d="M9 4H7a2 2 0 0 0-2 2v14
+             a2 2 0 0 0 2 2h10
+             a2 2 0 0 0 2-2V6
+             a2 2 0 0 0-2-2h-2"
+          stroke-width="1.8"
+          stroke-linejoin="round"/>
+    <!-- Check lines -->
+    <path d="M9 10h6M9 14h6M9 18h4"
+          stroke-width="1.6"
+          stroke-linecap="round"/>
+  </svg>
+
+  Regular Assessment
+</h3>
+        <p class="text-sm text-gray-600">
+          Continuous evaluation to track every child’s progress.
+        </p>
+      </div>
+
+      <div class="bg-white p-8 rounded-2xl shadow hover:-translate-y-1 transition">
+        <h3 class="font-bold text-lg mb-2 flex items-center gap-2">
+  <svg xmlns="http://www.w3.org/2000/svg"
+       class="w-5 h-5 text-indigo-700"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor">
+    <!-- Teacher head -->
+    <circle cx="12" cy="7" r="3"
+            stroke-width="1.8"/>
+    <!-- Body -->
+    <path d="M5 21v-2
+             a4 4 0 0 1 4-4h6
+             a4 4 0 0 1 4 4v2"
+          stroke-width="1.8"
+          stroke-linejoin="round"/>
+    <!-- Guidance lines -->
+    <path d="M3 11h4M17 11h4"
+          stroke-width="1.6"
+          stroke-linecap="round"/>
+  </svg>
+
+  Individual Attention
+</h3>
+        <p class="text-sm text-gray-600">
+          Small class strength ensures personal care & guidance.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= PRINCIPAL MESSAGE ================= -->
+<section class="py-24 bg-gradient-to-b from-gray-50 to-white">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-extrabold text-gray-800 mb-4">
+        Message from the Principal
+      </h2>
+      <p class="text-gray-500 max-w-2xl mx-auto">
+        A few words from the leader who guides our school with vision,
+        care, and commitment.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+
+      <!-- Photo -->
+      <div class="order-1 md:order-2 flex justify-center">
+        <div class="bg-white rounded-2xl shadow-xl p-4 w-72 text-center">
+          <img id="principalPhoto"
+               src="https://via.placeholder.com/300"
+               class="h-64 w-64 object-cover rounded-full mx-auto shadow-lg mb-4" />
+          <p id="principalRole" class="font-semibold text-gray-800">
+            School Principal
+          </p>
+          <p id="principalSubRole" class="text-sm text-gray-500">
+            Academic Head
+          </p>
+        </div>
+      </div>
+
+      <!-- Message -->
+      <div class="order-2 md:order-1 bg-white rounded-2xl shadow-xl p-10 relative">
+        <span class="absolute hidden sm:flex -top-6 -left-6 bg-indigo-700 text-white
+                     w-12 h-12 items-center justify-center
+                     rounded-full text-2xl shadow-lg">❝</span>
+
+        <p id="principalMessage"
+           class="text-gray-700 leading-relaxed tracking-wide text-lg">
+        </p>
+
+        <div class="mt-6 border-t pt-4">
+          <p id="principalName"
+             class="font-bold text-indigo-700 text-lg"></p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+    
+
+<!-- ================= SCHOOL FACILITIES ================= -->
+<section id="facilities" class="py-24 bg-gradient-to-b from-white to-indigo-50">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-extrabold text-gray-800 mb-4">
+        School Facilities
+      </h2>
+      <p class="text-gray-500 max-w-2xl mx-auto">
+        We provide a well-equipped, safe, and engaging learning
+        environment to support every child’s growth.
+      </p>
+    </div>
+
+    <!-- Facilities Grid -->
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-10">
+
+      <!-- Facility Card -->
+      <div class="group bg-white rounded-2xl shadow-lg p-8 text-center
+            hover:-translate-y-2 hover:shadow-2xl transition">
+
+  <!-- Smart Classroom Icon -->
+  <div class="mb-5 flex justify-center group-hover:scale-110 transition">
+    <svg xmlns="http://www.w3.org/2000/svg"
+         class="w-14 h-14 text-indigo-700"
+         fill="none"
+         viewBox="0 0 24 24"
+         stroke="currentColor">
+      <!-- Screen -->
+      <rect x="3" y="4" width="18" height="12" rx="2"
+            stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Stand -->
+      <path d="M8 20h8M12 16v4"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      <!-- Digital content -->
+      <path d="M8 8h8M8 11h5"
+            stroke-width="1.8"
+            stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <h3 class="text-xl font-bold text-indigo-700 mb-3">
+    Smart Classrooms
+  </h3>
+
+  <p class="text-sm text-gray-600">
+    Digitally enabled classrooms that enhance learning
+    through visual and interactive teaching methods.
+  </p>
+</div>
+
+      <!-- Facility Card -->
+      <div class="group bg-white rounded-2xl shadow-lg p-8 text-center
+            hover:-translate-y-2 hover:shadow-2xl transition">
+
+  <!-- Professional Activity Icon -->
+  <div class="mb-5 flex justify-center group-hover:scale-110 transition">
+    <svg xmlns="http://www.w3.org/2000/svg"
+         class="w-14 h-14 text-indigo-700"
+         fill="none"
+         viewBox="0 0 24 24"
+         stroke="currentColor">
+      <path stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            d="M12 3l8 4v5c0 5-3.5 8.5-8 9-4.5-.5-8-4-8-9V7l8-4z" />
+      <path stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            d="M9 12l2 2 4-4" />
+    </svg>
+  </div>
+
+  <h3 class="text-xl font-bold text-indigo-700 mb-3">
+    Activity-Based Learning
+  </h3>
+
+  <p class="text-sm text-gray-600">
+    Hands-on activities that help children understand
+    concepts through experience and creativity.
+  </p>
+</div>
+
+      <!-- Facility Card -->
+      <div class="group bg-white rounded-2xl shadow-lg p-8 text-center
+            hover:-translate-y-2 hover:shadow-2xl transition">
+
+  <!-- Professional Sports Icon -->
+  <div class="mb-5 flex justify-center group-hover:scale-110 transition">
+    <svg xmlns="http://www.w3.org/2000/svg"
+         class="w-14 h-14 text-indigo-700"
+         fill="none"
+         viewBox="0 0 24 24"
+         stroke="currentColor">
+      <path stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            d="M6 3v18M18 3v18M3 12h18" />
+      <circle cx="12" cy="12" r="3" stroke-width="1.8"/>
+    </svg>
+  </div>
+
+  <h3 class="text-xl font-bold text-indigo-700 mb-3">
+    Playground & Sports
+  </h3>
+
+  <p class="text-sm text-gray-600">
+    Open play areas and sports activities to promote
+    physical fitness and teamwork.
+  </p>
+</div>
+
+      <!-- Facility Card -->
+      <div class="group bg-white rounded-2xl shadow-lg p-8 text-center
+            hover:-translate-y-2 hover:shadow-2xl transition">
+
+  <!-- Professional Shield / Security Icon -->
+  <div class="mb-5 flex justify-center group-hover:scale-110 transition">
+    <svg xmlns="http://www.w3.org/2000/svg"
+         class="w-14 h-14 text-indigo-700"
+         fill="none"
+         viewBox="0 0 24 24"
+         stroke="currentColor">
+      <path stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            d="M12 3l7 4v5c0 5-3.5 9-7 9s-7-4-7-9V7l7-4z"/>
+      <path stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            d="M9 12l2 2 4-4"/>
+    </svg>
+  </div>
+
+  <h3 class="text-xl font-bold text-indigo-700 mb-3">
+    Safe Campus
+  </h3>
+
+  <p class="text-sm text-gray-600">
+    A secure, hygienic, and child-friendly campus with
+    safety protocols in place.
+  </p>
+</div>
+
+      <!-- Facility Card -->
+    <div class="group bg-white rounded-2xl shadow-lg p-8 text-center
+            hover:-translate-y-2 hover:shadow-2xl transition">
+
+  <!-- Professional Assessment / Clipboard Icon -->
+  <div class="mb-5 flex justify-center group-hover:scale-110 transition">
+    <svg xmlns="http://www.w3.org/2000/svg"
+         class="w-14 h-14 text-indigo-700"
+         fill="none"
+         viewBox="0 0 24 24"
+         stroke="currentColor">
+      <path stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            d="M9 5h6a2 2 0 012 2v12a2 2 0 01-2 2H9a2 2 0 01-2-2V7a2 2 0 012-2z"/>
+      <path stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            d="M9 3h6v4H9V3z"/>
+      <path stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="1.8"
+            d="M9 11h6M9 15h4"/>
+    </svg>
+  </div>
+
+  <h3 class="text-xl font-bold text-indigo-700 mb-3">
+    Regular Assessments
+  </h3>
+
+  <p class="text-sm text-gray-600">
+    Continuous assessment system to track progress
+    and improve learning outcomes.
+  </p>
+</div>
+
+      <!-- Facility Card -->
+      <div class="group bg-white rounded-2xl shadow-lg p-8 text-center
+            hover:-translate-y-2 hover:shadow-2xl transition">
+
+  <!-- Professional Teacher / Educator Icon -->
+  <div class="mb-5 flex justify-center group-hover:scale-110 transition">
+    <svg xmlns="http://www.w3.org/2000/svg"
+         class="w-14 h-14 text-indigo-700"
+         fill="none"
+         viewBox="0 0 24 24"
+         stroke="currentColor">
+      <!-- Head -->
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+            d="M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+      <!-- Body -->
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+            d="M4 20a8 8 0 0116 0"/>
+      <!-- Book -->
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
+            d="M16 13h4v6h-4zM4 13h4v6H4z"/>
+    </svg>
+  </div>
+
+  <h3 class="text-xl font-bold text-indigo-700 mb-3">
+    Qualified Teachers
+  </h3>
+
+  <p class="text-sm text-gray-600">
+    Experienced and trained teachers who focus on
+    individual attention and care.
+  </p>
+</div>
+</section>
+
+<!-- ================= CHILD SAFETY & DISCIPLINE ================= -->
+<section class="py-24 bg-gradient-to-b from-white to-green-50">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-extrabold text-gray-800 mb-4">
+        Child Safety & Discipline
+      </h2>
+      <p class="text-gray-500 max-w-2xl mx-auto">
+        The safety, well-being, and discipline of every child is our
+        highest priority at Virat Children Academy.
+      </p>
+    </div>
+
+    <!-- Safety Cards -->
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-8">
+
+      <!-- Card 1 : Safe Campus -->
+      <div class="group bg-white rounded-2xl shadow-lg p-6 text-center
+                  hover:-translate-y-2 hover:shadow-2xl transition">
+        <div class="flex justify-center mb-4 group-hover:scale-110 transition">
+          <svg class="w-10 h-10 text-green-600" fill="none" stroke="currentColor"
+               viewBox="0 0 24 24" stroke-width="1.8">
+            <path d="M3 10l9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+            <path d="M9 22V12h6v10"/>
+          </svg>
+        </div>
+        <h3 class="text-lg font-bold text-green-700 mb-2">
+          Safe Campus Environment
+        </h3>
+        <p class="text-sm text-gray-600">
+          A secure and child-friendly campus with constant monitoring
+          and safety measures.
+        </p>
+      </div>
+
+      <!-- Card 2 : Caring Supervision -->
+      <div class="group bg-white rounded-2xl shadow-lg p-6 text-center
+                  hover:-translate-y-2 hover:shadow-2xl transition">
+        <div class="flex justify-center mb-4 group-hover:scale-110 transition">
+          <svg class="w-10 h-10 text-green-600" fill="none" stroke="currentColor"
+               viewBox="0 0 24 24" stroke-width="1.8">
+            <circle cx="12" cy="7" r="3"/>
+            <path d="M5 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/>
+          </svg>
+        </div>
+        <h3 class="text-lg font-bold text-green-700 mb-2">
+          Caring Supervision
+        </h3>
+        <p class="text-sm text-gray-600">
+          Dedicated teachers and staff ensure every child is
+          supervised with care and attention.
+        </p>
+      </div>
+
+      <!-- Card 3 : Positive Discipline -->
+      <div class="group bg-white rounded-2xl shadow-lg p-6 text-center
+                  hover:-translate-y-2 hover:shadow-2xl transition">
+        <div class="flex justify-center mb-4 group-hover:scale-110 transition">
+          <svg class="w-10 h-10 text-green-600" fill="none" stroke="currentColor"
+               viewBox="0 0 24 24" stroke-width="1.8">
+            <path d="M16 11V7a4 4 0 0 0-8 0v4"/>
+            <rect x="5" y="11" width="14" height="10" rx="2"/>
+          </svg>
+        </div>
+        <h3 class="text-lg font-bold text-green-700 mb-2">
+          Positive Discipline Policy
+        </h3>
+        <p class="text-sm text-gray-600">
+          We follow positive discipline practices that encourage
+          responsibility and respect.
+        </p>
+      </div>
+
+      <!-- Card 4 : Student Well-being -->
+      <div class="group bg-white rounded-2xl shadow-lg p-6 text-center
+                  hover:-translate-y-2 hover:shadow-2xl transition">
+        <div class="flex justify-center mb-4 group-hover:scale-110 transition">
+          <svg class="w-10 h-10 text-green-600" fill="none" stroke="currentColor"
+               viewBox="0 0 24 24" stroke-width="1.8">
+            <path d="M12 21s-6-4.35-9-8.5
+                     A5 5 0 0 1 12 6a5 5 0 0 1 9 6.5
+                     c-3 4.15-9 8.5-9 8.5z"/>
+          </svg>
+        </div>
+        <h3 class="text-lg font-bold text-green-700 mb-2">
+          Student Well-being Focus
+        </h3>
+        <p class="text-sm text-gray-600">
+          Emotional, physical, and mental well-being of students
+          is always prioritized.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEACHING METHODOLOGY ================= -->
+<section class="py-24 bg-gradient-to-b from-gray-50 to-white">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-extrabold text-gray-800 mb-4">
+        Our Teaching Methodology
+      </h2>
+      <p class="text-gray-500 max-w-2xl mx-auto">
+        We follow modern, child-centric teaching methods that make learning
+        enjoyable, meaningful, and effective.
+      </p>
+    </div>
+
+    <!-- Methodology Cards -->
+    <div class="grid md:grid-cols-3 gap-10">
+
+      <!-- Card 1 -->
+      <div class="group bg-white rounded-2xl shadow-lg p-8 text-center
+                  hover:-translate-y-2 hover:shadow-2xl transition">
+        <div class="flex justify-center mb-5 group-hover:scale-110 transition">
+          <svg class="w-12 h-12 text-indigo-600" fill="none" stroke="currentColor" stroke-width="1.8"
+               viewBox="0 0 24 24">
+            <path d="M9 12h6M12 9v6"/>
+            <circle cx="12" cy="12" r="9"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold text-indigo-700 mb-3">
+          Activity-Based Learning
+        </h3>
+        <p class="text-gray-600 text-sm leading-relaxed">
+          Children learn best by doing. Our activity-based approach
+          encourages participation, exploration, and hands-on learning.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="group bg-white rounded-2xl shadow-lg p-8 text-center
+                  hover:-translate-y-2 hover:shadow-2xl transition">
+        <div class="flex justify-center mb-5 group-hover:scale-110 transition">
+          <svg class="w-12 h-12 text-indigo-600" fill="none" stroke="currentColor" stroke-width="1.8"
+               viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7" rx="2"/>
+            <rect x="14" y="3" width="7" height="7" rx="2"/>
+            <rect x="3" y="14" width="7" height="7" rx="2"/>
+            <rect x="14" y="14" width="7" height="7" rx="2"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold text-indigo-700 mb-3">
+          Learning Through Play
+        </h3>
+        <p class="text-gray-600 text-sm leading-relaxed">
+          Play-based learning helps children develop creativity,
+          social skills, and problem-solving abilities naturally.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="group bg-white rounded-2xl shadow-lg p-8 text-center
+                  hover:-translate-y-2 hover:shadow-2xl transition">
+        <div class="flex justify-center mb-5 group-hover:scale-110 transition">
+          <svg class="w-12 h-12 text-indigo-600" fill="none" stroke="currentColor" stroke-width="1.8"
+               viewBox="0 0 24 24">
+            <path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6-10-6-10-6z"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold text-indigo-700 mb-3">
+          Practical & Visual Teaching
+        </h3>
+        <p class="text-gray-600 text-sm leading-relaxed">
+          Visual aids, real-life examples, and practical demonstrations
+          help children understand concepts more clearly.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= SCHOOL TIMINGS ================= -->
+<section class="py-24 bg-gradient-to-br from-indigo-50 via-white to-blue-50">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-14">
+      <h2 class="text-4xl font-extrabold text-gray-800 mb-4">
+        School Timings
+      </h2>
+      <p class="text-gray-500 max-w-xl mx-auto">
+        Our school follows a structured and child-friendly schedule
+        to ensure balanced learning and growth.
+      </p>
+    </div>
+
+    <!-- Timings Cards -->
+    <div class="grid sm:grid-cols-2 gap-8 text-center">
+
+      <!-- School Timing -->
+      <div class="bg-white rounded-2xl shadow-xl p-8 hover:scale-[1.02] transition">
+        <div class="flex justify-center mb-4">
+          <!-- School Building Icon -->
+          <svg class="w-12 h-12 text-indigo-600" fill="none" stroke="currentColor" stroke-width="1.8"
+               viewBox="0 0 24 24">
+            <path d="M3 10l9-7 9 7"/>
+            <path d="M5 10v10h14V10"/>
+            <path d="M9 20v-6h6v6"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold text-indigo-700 mb-2">
+          School Hours
+        </h3>
+        <p class="text-gray-700 text-lg">
+          <strong>Monday – Saturday</strong><br>
+          9:00 AM – 1:30 PM
+        </p>
+      </div>
+
+      <!-- Office Timing -->
+      <div class="bg-white rounded-2xl shadow-xl p-8 hover:scale-[1.02] transition">
+        <div class="flex justify-center mb-4">
+          <!-- Clock Icon -->
+          <svg class="w-12 h-12 text-indigo-600" fill="none" stroke="currentColor" stroke-width="1.8"
+               viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 7v5l3 3"/>
+          </svg>
+        </div>
+        <h3 class="text-xl font-bold text-indigo-700 mb-2">
+          Office Hours
+        </h3>
+        <p class="text-gray-700 text-lg">
+          <strong>Monday – Saturday</strong><br>
+          9:00 AM – 2:00 PM
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Note -->
+    <div class="mt-12 text-center">
+      <p class="text-sm text-gray-500">
+        ⓘ Timings may vary during examinations, events, or holidays.
+        Parents will be informed in advance.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FAQ SECTION ================= -->
+<section class="py-24 bg-gradient-to-b from-gray-50 to-white">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-14">
+      <h2 class="text-4xl font-extrabold text-gray-800 mb-4">
+        Frequently Asked Questions
+      </h2>
+      <p class="text-gray-500 max-w-2xl mx-auto">
+        Here are some common questions parents ask about admissions and school policies.
+      </p>
+    </div>
+
+    <!-- FAQ Container -->
+    <div class="max-w-4xl mx-auto space-y-5">
+
+      <!-- FAQ Item -->
+      <div class="faq-item bg-white rounded-2xl shadow-md hover:shadow-xl transition">
+        <button class="faq-btn w-full flex justify-between items-center p-6 text-left">
+          <span class="font-semibold text-gray-800">
+            🎓 What is the age criteria for admission?
+          </span>
+          <span class="icon text-2xl text-indigo-600">+</span>
+        </button>
+        <div class="faq-content hidden px-6 pb-6 text-gray-600 leading-relaxed">
+          Admission age criteria depends on the class applied for.
+          Please contact the school office for detailed guidance.
+        </div>
+      </div>
+
+      <!-- FAQ Item -->
+      <div class="faq-item bg-white rounded-2xl shadow-md hover:shadow-xl transition">
+        <button class="faq-btn w-full flex justify-between items-center p-6 text-left">
+          <span class="font-semibold text-gray-800">
+            🚌 Is transportation facility available?
+          </span>
+          <span class="icon text-2xl text-indigo-600">+</span>
+        </button>
+        <div class="faq-content hidden px-6 pb-6 text-gray-600 leading-relaxed">
+          Transportation facility details may vary.
+          Parents are requested to contact the school office for availability.
+        </div>
+      </div>
+
+      <!-- FAQ Item -->
+      <div class="faq-item bg-white rounded-2xl shadow-md hover:shadow-xl transition">
+        <button class="faq-btn w-full flex justify-between items-center p-6 text-left">
+          <span class="font-semibold text-gray-800">
+            📢 How do parents receive school updates?
+          </span>
+          <span class="icon text-2xl text-indigo-600">+</span>
+        </button>
+        <div class="faq-content hidden px-6 pb-6 text-gray-600 leading-relaxed">
+          Parents receive updates through official notices,
+          direct communication, and announcements from the school.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ JS ================= -->
+<script>
+  document.querySelectorAll(".faq-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const content = btn.nextElementSibling;
+      const icon = btn.querySelector(".icon");
+
+      content.classList.toggle("hidden");
+      icon.textContent = content.classList.contains("hidden") ? "+" : "−";
+    });
+  });
+</script>
+
+
+
+<!-- ================= ADMISSION PROCESS ================= -->
+<section id="admission" class="py-24 bg-gradient-to-r from-indigo-700 to-blue-700 text-white">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+
+    <h2 class="text-4xl font-extrabold mb-6">
+      Admissions Now Open
+    </h2>
+
+    <p class="text-lg max-w-2xl mx-auto mb-12 opacity-90">
+      Give your child the best start with quality early education
+      in a safe and caring environment.
+    </p>
+
+ <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+
+  <!-- Visit School -->
+  <div class="bg-white/90 text-indigo-700 p-6 rounded-2xl font-semibold
+              flex items-center gap-3 justify-center shadow hover:shadow-lg transition">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8"
+         viewBox="0 0 24 24">
+      <path d="M3 10l9-7 9 7"/>
+      <path d="M5 10v10h14V10"/>
+      <path d="M9 20v-6h6v6"/>
+    </svg>
+    Visit School
+  </div>
+
+  <!-- Fill Form -->
+  <div class="bg-white/90 text-indigo-700 p-6 rounded-2xl font-semibold
+              flex items-center gap-3 justify-center shadow hover:shadow-lg transition">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8"
+         viewBox="0 0 24 24">
+      <path d="M9 12h6"/>
+      <path d="M9 16h6"/>
+      <path d="M5 4h10l4 4v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/>
+    </svg>
+    Fill Form
+  </div>
+
+  <!-- Interaction -->
+  <div class="bg-white/90 text-indigo-700 p-6 rounded-2xl font-semibold
+              flex items-center gap-3 justify-center shadow hover:shadow-lg transition">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8"
+         viewBox="0 0 24 24">
+      <circle cx="9" cy="8" r="3"/>
+      <circle cx="17" cy="8" r="3"/>
+      <path d="M2 21v-2a4 4 0 0 1 4-4h6"/>
+      <path d="M14 15h3a4 4 0 0 1 4 4v2"/>
+    </svg>
+    Interaction
+  </div>
+
+  <!-- Confirmation -->
+  <div class="bg-white/90 text-indigo-700 p-6 rounded-2xl font-semibold
+              flex items-center gap-3 justify-center shadow hover:shadow-lg transition">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8"
+         viewBox="0 0 24 24">
+      <path d="M20 6L9 17l-5-5"/>
+    </svg>
+    Confirmation
+  </div>
+
+</div>
+
+  </div>
+</section>
+
+
+<!-- ================= CONTACT SECTION ================= -->
+<section id="contact" class="py-24 bg-gradient-to-br from-slate-50 via-white to-indigo-50">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-extrabold text-gray-800 mb-4">
+        Get in Touch
+      </h2>
+      <p class="text-lg text-gray-500 max-w-2xl mx-auto">
+        We’re always happy to help parents and guardians with admissions,
+        queries, and school visits.
+      </p>
+    </div>
+
+    <!-- Content Grid -->
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+
+      <!-- Contact Info Card -->
+      <div class="bg-white text-gray-800 rounded-2xl shadow-2xl p-8 space-y-6">
+
+        <h3 class="text-2xl font-bold text-indigo-700 mb-4">
+          Virat Children Academy
+        </h3>
+
+        <!-- Address -->
+        <div class="flex items-center gap-3 text-gray-700">
+          <svg class="w-5 h-5 text-indigo-600" fill="none" stroke="currentColor" stroke-width="1.8"
+               viewBox="0 0 24 24">
+            <path d="M12 11a3 3 0 100-6 3 3 0 000 6z"/>
+            <path d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z"/>
+          </svg>
+          <span>Kuchaman City, Rajasthan</span>
+        </div>
+
+        <!-- Phone -->
+        <div class="flex items-center gap-3 text-gray-700">
+          <svg class="w-5 h-5 text-indigo-600" fill="none" stroke="currentColor" stroke-width="1.8"
+               viewBox="0 0 24 24">
+            <path d="M3 5a2 2 0 012-2h3l2 5-2 1a11 11 0 005 5l1-2 5 2v3a2 2 0 01-2 2A16 16 0 013 5z"/>
+          </svg>
+          <span>+91 XXXXXXXXXX</span>
+        </div>
+
+        <!-- Timings -->
+        <div class="flex items-start gap-3 text-gray-700">
+          <svg class="w-5 h-5 text-indigo-600 mt-1" fill="none" stroke="currentColor" stroke-width="1.8"
+               viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 7v5l3 3"/>
+          </svg>
+          <p>
+            <strong>School Hours:</strong><br>
+            Monday – Saturday<br>
+            9:00 AM – 1:30 PM
+          </p>
+        </div>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4 pt-4">
+          <a href="https://wa.me/91XXXXXXXXXX"
+             class="flex-1 flex items-center justify-center gap-2
+                    bg-green-500 hover:bg-green-600 text-white
+                    py-3 rounded-full font-semibold transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8"
+                 viewBox="0 0 24 24">
+              <path d="M20 13V7a2 2 0 00-2-2H6a2 2 0 00-2 2v10a2 2 0 002 2h7"/>
+              <path d="M16 16l4 4m0-4l-4 4"/>
+            </svg>
+            WhatsApp Enquiry
+          </a>
+
+          <a href="#admission"
+             class="flex-1 flex items-center justify-center gap-2
+                    bg-indigo-700 hover:bg-indigo-800 text-white
+                    py-3 rounded-full font-semibold transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8"
+                 viewBox="0 0 24 24">
+              <path d="M5 4h10l4 4v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/>
+              <path d="M9 12h6M9 16h6"/>
+            </svg>
+            Admission Enquiry
+          </a>
+        </div>
+      </div>
+
+      <!-- Map Card -->
+      <div class="rounded-2xl overflow-hidden shadow-2xl border border-gray-200">
+        <iframe
+          class="w-full h-[420px]"
+          src="https://www.google.com/maps?q=Kuchaman%20City%20Rajasthan&output=embed"
+          loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-gray-900 text-gray-400 py-10">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8 text-sm">
+
+    <div>
+      <h4 class="text-white font-bold mb-3">Virat Children Academy</h4>
+      <p>Quality education with discipline & care.</p>
+    </div>
+
+    <div>
+      <h4 class="text-white font-bold mb-3">Quick Links</h4>
+      <ul class="space-y-2">
+        <li><a href="#about">About</a></li>
+        <li><a href="#academics">Academics</a></li>
+        <li><a href="#admission">Admission</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-white font-bold mb-3">Contact</h4>
+      <p>Kuchaman City, Rajasthan</p>
+      <p>📞 +91 XXXXXXXXXX</p>
+    </div>
+
+  </div>
+
+
+   <!-- <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-start sm:items-center gap-3">
+    <img src="logo.jpg" alt="Virat Children Academy Logo"
+         class="h-10 w-10 object-cover rounded-full border-2 border-gray-800">
+    <span class="font-semibold text-lg">
+      Virat Children Academy
+    </span>
+  </div> -->
+  
+
+
+  <p class="text-center mt-6 text-xs">
+    © 2026 Virat Children Academy. All Rights Reserved. <br> <br> Designed by Ashutosh Raj
+  </p>
+</footer>
+
+<!-- ================= JS ================= -->
+
+<a href="https://wa.me/91XXXXXXXXXX"
+   target="_blank"
+   class="fixed bottom-6 right-6 z-50 flex items-center gap-3
+          bg-green-500 hover:bg-green-600 text-white
+          px-5 py-3 rounded-full shadow-xl
+          transition hover:scale-105">
+
+  <!-- WhatsApp SVG Icon -->
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 32 32"
+       class="w-6 h-6 fill-white">
+    <path d="M19.11 17.27c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.66.15-.2.3-.76.97-.93 1.17-.17.2-.34.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.34.45-.51.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.66-1.6-.9-2.2-.24-.58-.48-.5-.66-.51h-.56c-.2 0-.52.07-.8.37-.27.3-1.05 1.03-1.05 2.5 0 1.47 1.08 2.9 1.23 3.1.15.2 2.12 3.23 5.14 4.53.72.31 1.28.5 1.72.64.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+    <path d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.65.86 5.1 2.33 7.08L4 29l7.08-2.28a11.96 11.96 0 004.94 1.06c6.62 0 12.02-5.4 12.02-12.02C28.04 8.4 22.64 3 16.02 3z"/>
+  </svg>
+
+  <span class="hidden sm:block">WhatsApp</span>
+</a>
+
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  const navbar = document.getElementById("navbar");
+
+  // Toggle mobile menu
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+
+  // Close menu when a link is clicked
+  mobileMenu.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      mobileMenu.classList.add("hidden");
+    });
+  });
+
+  // Navbar transparency on scroll
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 50) {
+      navbar.classList.remove("bg-transparent");
+      navbar.classList.add("bg-white", "shadow");
+    } else {
+      navbar.classList.add("bg-transparent");
+      navbar.classList.remove("bg-white", "shadow");
+    }
+  });
+</script>  
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+
+// Toggle mobile menu
+menuBtn.addEventListener("click", () => {
+  mobileMenu.classList.toggle("hidden");
+});
+</script>
+
+<script>
+  // Get references to the hamburger button and mobile menu
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  // Toggle the menu visibility on click
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+
+<script>
+  const savedBanner = localStorage.getItem("HERO_BANNER");
+
+  if (savedBanner) {
+    document.getElementById("hero").style.backgroundImage =
+      "url(" + savedBanner + ")";
+  }
+</script>
+
+<script>
+  const noticeMarquee = document.getElementById("noticeMarquee");
+
+  const notices = JSON.parse(localStorage.getItem("SCHOOL_NOTICES")) || [];
+
+  if (notices.length === 0) {
+    noticeMarquee.innerHTML =
+      `<p class="text-gray-500">No latest notices available.</p>`;
+  } else {
+    noticeMarquee.innerHTML = "";
+    notices.forEach(n => {
+      noticeMarquee.innerHTML += `
+        <p class="text-gray-700 font-medium animate-pulse">
+          📢 ${n.text}
+        </p>
+      `;
+    });
+  }
+</script>
+
+<script>
+const principal =
+  JSON.parse(localStorage.getItem("PRINCIPAL_DATA"));
+
+if (principal) {
+  document.getElementById("principalPhoto").src = principal.photo;
+  document.getElementById("principalName").innerText = principal.name;
+  document.getElementById("principalMessage").innerText = principal.message;
+  document.getElementById("principalRole").innerText = principal.role;
+  document.getElementById("principalSubRole").innerText = principal.subRole;
+}
+</script>
+
+<script>
+const data = JSON.parse(localStorage.getItem("PRINCIPAL_DATA")) || {};
+
+document.getElementById('principalMessage').innerText = data.message || "Welcome to Virat Children Academy.";
+document.getElementById('principalName').innerText = data.name || "Principal Name";
+document.getElementById('principalPhoto').src = data.photo || "https://via.placeholder.com/300";
+</script>
+
+</body>
+</html>

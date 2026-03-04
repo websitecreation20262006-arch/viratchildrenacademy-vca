@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gallery | Virat Children Academy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'Poppins', sans-serif; }
+</style>
+</head>
+
+<body class="bg-gray-50">
+
+<!-- ================= NAVBAR ================= -->
+<header class="sticky top-0 bg-white shadow z-50">
+  <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-16">
+    <h1 class="font-extrabold text-indigo-700 text-lg">
+      Virat Children Academy
+    </h1>
+
+    <nav class="hidden md:flex gap-6 font-medium">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="admission.html">Admission</a>
+      <a href="gallery.html" class="text-indigo-600 font-semibold">Gallery</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= GALLERY SECTION ================= -->
+<section class="py-20 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold mb-4">School Gallery</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">
+        A glimpse of joyful learning, celebrations, activities and
+        everyday moments at Virat Children Academy.
+      </p>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div
+      id="galleryContainer"
+      class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-gray-900 text-gray-400 py-10">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8 text-sm">
+
+    <div>
+      <h4 class="text-white font-bold mb-3">Virat Children Academy</h4>
+      <p>Quality education with discipline & care.</p>
+    </div>
+
+    <div>
+      <h4 class="text-white font-bold mb-3">Quick Links</h4>
+      <ul class="space-y-2">
+        <li><a href="about.html">About</a></li>
+        <li><a href="admission.html">Admission</a></li>
+        <li><a href="teacher.html">Teachers</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-white font-bold mb-3">Contact</h4>
+      <p>Kuchaman City, Rajasthan</p>
+      <p>📞 +91 XXXXXXXXXX</p>
+    </div>
+
+  </div>
+
+  <p class="text-center mt-6 text-xs">
+    © 2026 Virat Children Academy. All Rights Reserved.
+  </p>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+const galleryContainer = document.getElementById("galleryContainer");
+const gallery = JSON.parse(localStorage.getItem("SCHOOL_GALLERY")) || [];
+
+if (gallery.length === 0) {
+  galleryContainer.innerHTML =
+    "<p class='col-span-full text-center text-gray-500'>No gallery images uploaded yet</p>";
+} else {
+  gallery.forEach((img, i) => {
+    galleryContainer.innerHTML += `
+      <div
+        class="overflow-hidden rounded-xl shadow group cursor-pointer"
+        onclick="openLightbox(${i})">
+        <img
+          src="${img}"
+          class="w-full h-52 object-cover transition duration-300 group-hover:scale-110">
+      </div>
+    `;
+  });
+}
+
+function openLightbox(index) {
+  const modal = document.createElement("div");
+  modal.className =
+    "fixed inset-0 bg-black/80 flex items-center justify-center z-50";
+
+  modal.innerHTML = `
+    <div class="relative">
+      <img src="${gallery[index]}"
+        class="max-h-[90vh] max-w-[90vw] rounded-xl shadow-2xl">
+      <span class="absolute -top-8 right-0 text-white text-sm">
+        Click anywhere to close
+      </span>
+    </div>
+  `;
+
+  modal.onclick = () => modal.remove();
+  document.body.appendChild(modal);
+}
+</script>
+
+</body>
+</html>
